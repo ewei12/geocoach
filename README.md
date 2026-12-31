@@ -20,7 +20,7 @@ Inference runs on Modal's serverless platform, so embeddings are computed live f
 
 **Data scaling**: Doubling the training data from 234K to 449K images raised accuracy from 72.4% to 76.2% on the same held-out test set.
 
-**Model comparison on the earlier 234k image dataset**: Tested logistic regression, an MLP, and XGBoost on the same DINOv3 embeddings and train/test split. The MLP performed best (73.0% accuracy and 0.730 macro-F1), followed by logistic regression (70.1% accuracy and 0.702 macro-F1), with XGBoost performing the worst (62.2% accuracy and 0.621 macro-F1).
+**Model comparison on the earlier 234k image dataset**: Tested logistic regression, an MLP, and XGBoost on the same DINOv3 embeddings and train/test split. The MLP performed best (76.2% accuracy and 0.761 macro-F1), followed by logistic regression (70.1% accuracy and 0.702 macro-F1), with XGBoost performing the worst (62.2% accuracy and 0.621 macro-F1).
 
 Classification errors were mostly for visually similar country clusters rather than spreading evenly across all 117 countries.
 
